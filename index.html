@@ -819,9 +819,10 @@ footer{padding:40px 24px 32px;background:var(--ink-deep);color:var(--chalk)}
 
 <section style="padding-top:32px">
   <div class="container" style="max-width:720px">
-    <form name="devis" method="POST" action="/merci.html" data-netlify="true" data-netlify-honeypot="bot-field" enctype="multipart/form-data">
-      <input type="hidden" name="form-name" value="devis">
-      <p style="display:none"><label>Ne pas remplir : <input name="bot-field"></label></p>
+    <form name="devis" method="POST" action="https://formspree.io/f/xjyrypeo" enctype="multipart/form-data">
+      <input type="hidden" name="_subject" value="Nouvelle demande de devis APTA via le site">
+      <input type="hidden" name="_next" value="https://apta-terrassement.fr/merci.html">
+      <p style="display:none"><label>Ne pas remplir : <input name="_gotcha"></label></p>
 
       <div class="field">
         <label>Votre nom <span style="color:#C9A063">*</span></label>
