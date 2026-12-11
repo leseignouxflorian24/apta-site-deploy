@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demande envoyée — APTA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap">
+<style>
+  :root { --ink:#0A0A0A; --chalk:#FDFCF8; --gold:#C9A063; --blue:#0558B5; --ink-med:#4A4A4A; --ink-soft:#6A6A6A; }
+  html,body { margin:0; padding:0; background:var(--chalk); color:var(--ink); font-family:'Inter',sans-serif; }
+  .wrap { max-width:640px; margin:0 auto; padding:80px 24px; text-align:center; }
+  .eyebrow { font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold); margin-bottom:24px }
+  h1 { font-family:'Cormorant Garamond',serif; font-weight:700; font-size:52px; line-height:1.05; margin:0 0 20px; }
+  h1 span { color:var(--blue); font-style:italic; font-weight:400 }
+  p { font-size:17px; line-height:1.6; color:var(--ink-med); max-width:520px; margin:0 auto 28px }
+  .ornament { display:flex; align-items:center; justify-content:center; gap:14px; margin:28px 0 }
+  .ornament .line { width:70px; height:0.8px; background:var(--gold) }
+  .ornament .diamond { width:6px; height:6px; background:var(--gold); transform:rotate(45deg) }
+  .actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:32px }
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 24px; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:14px; letter-spacing:0.02em; text-decoration:none; border:1px solid var(--ink); }
+  .btn-dark { background:var(--ink); color:var(--chalk) }
+  .btn-outline { background:transparent; color:var(--ink) }
+  .phone { font-family:'Cormorant Garamond',serif; font-size:28px; margin-top:40px; color:var(--ink); text-decoration:none }
+  .phone-label { font-family:'Space Grotesk',sans-serif; font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink-soft); margin-top:8px }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Demande envoyée</div>
+  <h1>Merci.<br>Votre message est<br><span>bien parti.</span></h1>
+
+  <div class="ornament">
+    <div class="line"></div>
+    <div class="diamond"></div>
+    <div class="line"></div>
+  </div>
+
+  <p>Arnaud vous recontacte sous <strong>48 h ouvrées</strong> pour un premier échange et, si besoin, une visite du terrain.</p>
+  <p>Vérifiez vos spams les premiers jours : la première réponse peut y atterrir.</p>
+
+  <div class="actions">
+    <a href="/" class="btn btn-dark">Retour à l'accueil</a>
+    <a href="/#/realisations" class="btn btn-outline">Voir nos chantiers</a>
+  </div>
+
+  <a href="tel:+33783026150" class="phone">07 83 02 61 50</a>
+  <div class="phone-label">Urgence · appel direct</div>
+</main>
+</body>
+</html>
