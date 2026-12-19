@@ -120,6 +120,19 @@ form.devis{background:#fff;border:1px solid var(--chalk-deep);padding:32px}
 footer{padding:40px 0 48px;border-top:1px solid var(--chalk-deep);font-size:13px;color:var(--ink-soft);text-align:center}
 footer a{color:var(--ink-soft);text-decoration:underline}
 
+.testimonials{margin:0 0 48px;padding:40px 0;border-top:1px solid var(--chalk-deep);border-bottom:1px solid var(--chalk-deep)}
+.testimonials .h-eyebrow{margin-bottom:12px}
+.testimonials .h-section{font-size:28px;color:var(--ink-deep);margin-bottom:32px;max-width:520px}
+.testimonial-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.testimonial{background:#fff;border:1px solid var(--chalk-deep);display:flex;flex-direction:column}
+.testimonial-photo{aspect-ratio:4/3;background:var(--chalk-deep);background-size:cover;background-position:center;position:relative;display:flex;align-items:center;justify-content:center}
+.testimonial-photo .photo-badge{font-family:'Space Grotesk';font-size:11px;font-weight:600;color:var(--ink-soft);text-align:center;letter-spacing:0.08em;text-transform:uppercase;background:rgba(255,255,255,0.92);padding:8px 12px;border:1px dashed var(--ink-soft)}
+.testimonial blockquote{margin:0;padding:22px 22px 14px;flex:1}
+.testimonial blockquote p{margin:0;font-size:15px;color:var(--ink-deep);line-height:1.5}
+.testimonial-footer{padding:0 22px 22px;font-family:'Space Grotesk';font-size:13px;color:var(--ink-soft);display:flex;flex-direction:column;gap:4px}
+.testimonial-footer strong{font-weight:600;color:var(--ink-deep);font-size:14px}
+.testimonial-footer .chantier-tag{font-size:12px;font-weight:500;color:var(--gold-dark);letter-spacing:0.02em;text-transform:uppercase}
+
 @media (max-width:640px){
   .intro h1{font-size:30px;line-height:1.05}
   .intro .lede{font-size:16px}
@@ -127,6 +140,8 @@ footer a{color:var(--ink-soft);text-decoration:underline}
   .field input,.field textarea,.field select{font-size:16px;padding:14px 12px}
   .field .radios label{font-size:15px;padding:14px}
   .btn-submit{font-size:16px;padding:18px}
+  .testimonial-grid{grid-template-columns:1fr}
+  .testimonials .h-section{font-size:24px;margin-bottom:24px}
 }
 </style>
 </head>
@@ -154,6 +169,63 @@ footer a{color:var(--ink-soft);text-decoration:underline}
         <span class="chip"><span class="mark">✓</span> Décennale Hoken</span>
       </div>
     </div>
+
+    <!-- ====================================================================
+         BLOC TÉMOIGNAGES — EN ATTENTE DE MATIÈRE ARNAUD
+         ====================================================================
+         STATUT : désactivé (encapsulé dans un commentaire HTML).
+         Le CSS .testimonials / .testimonial-grid / .testimonial est en place
+         dans la feuille de style ci-dessus. Il suffit d'activer le bloc une
+         fois les témoignages réels d'Arnaud récupérés.
+
+         POUR ACTIVER :
+         1. Récupérer 2 témoignages auprès d'Arnaud :
+            - Prénom + commune du client
+            - 1 à 2 phrases de ce qu'il a dit (SMS, bouche-à-oreille, message)
+            - Nature du chantier
+            - 1 photo chantier par témoignage (format paysage 4:3 recommandé,
+              800×600 minimum, à déposer dans /images/)
+         2. Remplacer chaque [PLACEHOLDER] par le contenu réel
+         3. Supprimer les deux balises de commentaire HTML autour de
+            <section class="testimonials">...</section>
+         4. Commit + push
+    ==================================================================== -->
+    <!--
+    <section class="testimonials">
+      <div class="h-eyebrow">Ce qu'en disent ceux qui ont déjà fait appel à Arnaud</div>
+      <h2 class="h-section">Des chantiers qui durent.</h2>
+
+      <div class="testimonial-grid">
+
+        <article class="testimonial">
+          <div class="testimonial-photo" style="background-image:url('/images/temoignage-1.jpg')">
+            <span class="photo-badge">Photo chantier 1</span>
+          </div>
+          <blockquote>
+            <p>« [CITATION CLIENT 1 — 1 à 2 phrases concrètes, extraites d'un SMS ou d'un retour réel. Exemple de ton visé : « Arnaud est venu sous 3 jours, décaissage propre en une semaine, il a prévenu dès qu'il a vu un souci de pente. Zéro reprise à faire. »] »</p>
+          </blockquote>
+          <footer class="testimonial-footer">
+            <strong>[PRÉNOM 1]</strong> <span>— [COMMUNE 1]</span>
+            <span class="chantier-tag">[Nature chantier, ex : Plateforme maison neuve, 220 m²]</span>
+          </footer>
+        </article>
+
+        <article class="testimonial">
+          <div class="testimonial-photo" style="background-image:url('/images/temoignage-2.jpg')">
+            <span class="photo-badge">Photo chantier 2</span>
+          </div>
+          <blockquote>
+            <p>« [CITATION CLIENT 2 — 1 à 2 phrases concrètes. Exemple de ton visé : « Devis clair, détaillé, 2 000 € de moins que le concurrent. Arrivé à l'heure, chantier bouclé dans le délai annoncé. »] »</p>
+          </blockquote>
+          <footer class="testimonial-footer">
+            <strong>[PRÉNOM 2]</strong> <span>— [COMMUNE 2]</span>
+            <span class="chantier-tag">[Nature chantier, ex : Allée carrossable 180 m²]</span>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+    -->
 
     <form class="devis" name="demande-devis" method="POST" action="https://formspree.io/f/xjyrypeo">
       <input type="hidden" name="_subject" value="Nouvelle demande de devis APTA (via /devis)">
