@@ -156,8 +156,13 @@ footer a{color:var(--ink-soft);text-decoration:underline}
     </div>
 
     <form class="devis" name="demande-devis" method="POST" action="https://formspree.io/f/xjyrypeo">
-      <input type="hidden" name="_subject" value="Nouvelle demande de devis APTA (via Instagram /devis)">
+      <input type="hidden" name="_subject" value="Nouvelle demande de devis APTA (via /devis)">
       <input type="hidden" name="_next" value="https://apta-terrassement.fr/devis-merci.html">
+
+      <input type="hidden" name="source-utm" id="utm-source" value="">
+      <input type="hidden" name="medium-utm" id="utm-medium" value="">
+      <input type="hidden" name="campagne-utm" id="utm-campaign" value="">
+      <input type="hidden" name="referer-page" id="referer-page" value="">
 
       <p class="honeypot"><label>Ne pas remplir : <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
 
@@ -213,6 +218,19 @@ footer a{color:var(--ink-soft);text-decoration:underline}
     <p>APTA Terrassement · Dordogne et limitrophes · <a href="/politique-confidentialite.html">Politique de confidentialité</a></p>
   </div>
 </footer>
+
+<script>
+(function(){
+  try {
+    var params = new URLSearchParams(window.location.search);
+    var set = function(id, val){ var el = document.getElementById(id); if (el) el.value = val || ""; };
+    set("utm-source", params.get("utm_source"));
+    set("utm-medium", params.get("utm_medium"));
+    set("utm-campaign", params.get("utm_campaign"));
+    set("referer-page", document.referrer || "direct");
+  } catch(e) { /* silently ignore */ }
+})();
+</script>
 
 </body>
 </html>
