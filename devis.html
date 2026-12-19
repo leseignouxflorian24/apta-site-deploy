@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demande de devis — APTA Terrassement Dordogne</title>
+<meta name="description" content="Demande de devis APTA Terrassement en Dordogne. Réponse d'Arnaud sous 48h, visite gratuite.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --ink:#0466CB;
+  --ink-deep:#034FA3;
+  --ink-med:#0558B5;
+  --ink-soft:#4A6B85;
+  --ink-light:#B8C3D4;
+  --gold:#B8973F;
+  --gold-dark:#967826;
+  --chalk:#F2EEE6;
+  --chalk-deep:#E8E2D4;
+  --black:#0A0A0A;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--chalk);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.55}
+a{color:var(--ink);text-decoration:none}
+a:hover{color:var(--gold-dark)}
+img,svg{display:block;max-width:100%}
+button{font-family:inherit}
+
+.h-eyebrow{font-family:'Space Grotesk';font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-soft)}
+.h-display{font-family:'Space Grotesk';font-weight:600;line-height:1;letter-spacing:-0.025em;margin:0}
+.h-section{font-family:'Space Grotesk';font-weight:600;line-height:1.05;letter-spacing:-0.02em;margin:0}
+.accent{color:var(--gold)}
+
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+
+header.topbar{padding:28px 0 20px;border-bottom:1px solid var(--chalk-deep)}
+header.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:'Space Grotesk';font-weight:700;color:var(--ink-deep);font-size:20px;letter-spacing:-0.01em}
+.brand .dot{color:var(--gold)}
+.back-link{font-family:'Space Grotesk';font-size:13px;font-weight:500;color:var(--ink-soft)}
+.back-link:hover{color:var(--ink-deep)}
+
+main{padding:48px 0 80px}
+
+.intro{margin-bottom:40px}
+.intro .h-eyebrow{margin-bottom:12px}
+.intro h1{font-size:40px;color:var(--ink-deep)}
+.intro .lede{margin-top:16px;font-size:17px;color:var(--ink-soft);max-width:560px}
+
+.promise{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 40px}
+.promise .chip{display:inline-flex;align-items:center;gap:8px;background:#fff;padding:8px 14px;border:1px solid var(--chalk-deep);font-family:'Space Grotesk';font-size:13px;font-weight:500;color:var(--ink-deep)}
+.promise .chip .mark{color:var(--gold);font-weight:700}
+
+form.devis{background:#fff;border:1px solid var(--chalk-deep);padding:32px}
+.field{margin-bottom:24px}
+.field:last-of-type{margin-bottom:28px}
+.field label{display:block;font-family:'Space Grotesk';font-weight:600;font-size:14px;color:var(--ink-deep);margin-bottom:6px;letter-spacing:-0.005em}
+.field label .req{color:var(--gold);margin-left:4px}
+.field .hint{font-size:13px;color:var(--ink-soft);margin:0 0 10px}
+.field input[type=text],
+.field input[type=tel],
+.field input[type=date],
+.field textarea,
+.field select{
+  width:100%;
+  font-family:'Inter',system-ui,sans-serif;
+  font-size:15px;
+  color:var(--ink-deep);
+  background:var(--chalk);
+  border:1px solid var(--chalk-deep);
+  padding:14px 14px;
+  outline:none;
+  line-height:1.4;
+  -webkit-appearance:none;
+  appearance:none;
+  border-radius:0;
+}
+.field textarea{min-height:120px;resize:vertical;font-family:'Inter',system-ui,sans-serif}
+.field input:focus,
+.field textarea:focus,
+.field select:focus{border-color:var(--ink);background:#fff}
+.field .radios{display:flex;flex-direction:column;gap:10px}
+.field .radios label{display:flex;align-items:center;gap:12px;font-family:'Inter';font-weight:500;color:var(--ink-deep);background:var(--chalk);border:1px solid var(--chalk-deep);padding:14px 16px;cursor:pointer;font-size:15px;margin:0}
+.field .radios label:hover{background:var(--chalk-deep)}
+.field .radios input[type=radio]{accent-color:var(--gold);width:16px;height:16px;margin:0}
+.field .radios input[type=radio]:checked + span{color:var(--ink-deep);font-weight:600}
+
+/* honeypot anti-spam, caché */
+.honeypot{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+
+.btn-submit{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  font-family:'Space Grotesk';
+  font-weight:600;
+  font-size:16px;
+  color:#fff;
+  background:var(--ink-deep);
+  border:0;
+  padding:18px 28px;
+  cursor:pointer;
+  letter-spacing:-0.005em;
+  width:100%;
+  transition:background 0.15s ease;
+}
+.btn-submit:hover{background:var(--black)}
+.btn-submit:active{background:var(--ink)}
+
+.contact-alt{margin-top:28px;padding:20px 24px;background:var(--chalk-deep);text-align:center}
+.contact-alt .h-eyebrow{margin-bottom:8px}
+.contact-alt p{margin:0;font-size:15px;color:var(--ink-deep)}
+.contact-alt a{color:var(--ink-deep);font-weight:600;text-decoration:underline}
+
+footer{padding:40px 0 48px;border-top:1px solid var(--chalk-deep);font-size:13px;color:var(--ink-soft);text-align:center}
+footer a{color:var(--ink-soft);text-decoration:underline}
+
+@media (max-width:640px){
+  .intro h1{font-size:30px;line-height:1.05}
+  .intro .lede{font-size:16px}
+  form.devis{padding:24px 20px}
+  .field input,.field textarea,.field select{font-size:16px;padding:14px 12px}
+  .field .radios label{font-size:15px;padding:14px}
+  .btn-submit{font-size:16px;padding:18px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a href="/" class="brand">APTA<span class="dot">.</span> Terrassement</a>
+    <a href="/" class="back-link">← Retour au site</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="intro">
+      <div class="h-eyebrow">Demande de devis</div>
+      <h1 class="h-display">Dites nous en 1 minute,<br><span class="accent">on vous rappelle sous 48h.</span></h1>
+      <p class="lede">Arnaud revient vers vous par téléphone pour caler la visite gratuite sur site. Un devis clair, sans mauvaise surprise.</p>
+
+      <div class="promise">
+        <span class="chip"><span class="mark">✓</span> Devis sous 48h</span>
+        <span class="chip"><span class="mark">✓</span> Visite gratuite</span>
+        <span class="chip"><span class="mark">✓</span> Dordogne et limitrophes</span>
+        <span class="chip"><span class="mark">✓</span> Décennale Hoken</span>
+      </div>
+    </div>
+
+    <form class="devis" name="demande-devis" method="POST" action="https://formspree.io/f/xjyrypeo">
+      <input type="hidden" name="_subject" value="Nouvelle demande de devis APTA (via Instagram /devis)">
+      <input type="hidden" name="_next" value="https://apta-terrassement.fr/devis-merci.html">
+
+      <p class="honeypot"><label>Ne pas remplir : <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+
+      <div class="field">
+        <label for="prenom">Votre prénom et votre commune <span class="req">*</span></label>
+        <p class="hint">Pour qu'Arnaud sache à qui il parle et où se déplacer.</p>
+        <input type="text" id="prenom" name="prenom-commune" placeholder="ex : Marc, Périgueux" required autocomplete="name">
+      </div>
+
+      <div class="field">
+        <label for="tel">Votre numéro de téléphone <span class="req">*</span></label>
+        <p class="hint">Arnaud vous rappelle sous 48h, pas de spam.</p>
+        <input type="tel" id="tel" name="telephone" placeholder="06 12 34 56 78" required autocomplete="tel" inputmode="tel">
+      </div>
+
+      <div class="field">
+        <label>Nature de votre projet <span class="req">*</span></label>
+        <p class="hint">Si plusieurs, cochez le principal.</p>
+        <div class="radios">
+          <label><input type="radio" name="nature-projet" value="Allée carrossable" required><span>Allée carrossable</span></label>
+          <label><input type="radio" name="nature-projet" value="Assainissement non collectif (ANC)"><span>Assainissement non collectif (ANC)</span></label>
+          <label><input type="radio" name="nature-projet" value="Enrochement"><span>Enrochement</span></label>
+          <label><input type="radio" name="nature-projet" value="Plateforme maison neuve"><span>Plateforme maison neuve</span></label>
+          <label><input type="radio" name="nature-projet" value="Autre"><span>Autre</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="date">Date de visite souhaitée</label>
+        <p class="hint">Facultatif. Arnaud s'adapte à votre planning.</p>
+        <input type="date" id="date" name="date-visite">
+      </div>
+
+      <div class="field">
+        <label for="info">Autre info utile</label>
+        <p class="hint">Taille du terrain, accès, délai, contraintes particulières.</p>
+        <textarea id="info" name="autre-info" placeholder="ex : 200 m² à décaisser, accès étroit par le portail, chantier prévu avant mars"></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Envoyer ma demande de devis →</button>
+    </form>
+
+    <div class="contact-alt">
+      <div class="h-eyebrow">Besoin urgent ?</div>
+      <p>Appelez Arnaud directement au <a href="tel:+33783026150">07 83 02 61 50</a></p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>APTA Terrassement · Dordogne et limitrophes · <a href="/politique-confidentialite.html">Politique de confidentialité</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
