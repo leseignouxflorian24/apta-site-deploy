@@ -122,16 +122,21 @@ footer a{color:var(--ink-soft);text-decoration:underline}
 
 .testimonials{margin:0 0 48px;padding:40px 0;border-top:1px solid var(--chalk-deep);border-bottom:1px solid var(--chalk-deep)}
 .testimonials .h-eyebrow{margin-bottom:12px}
-.testimonials .h-section{font-size:28px;color:var(--ink-deep);margin-bottom:32px;max-width:520px}
+.testimonials .h-section{font-size:28px;color:var(--ink-deep);margin-bottom:28px;max-width:560px}
 .testimonial-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.testimonial{background:#fff;border:1px solid var(--chalk-deep);display:flex;flex-direction:column}
-.testimonial-photo{aspect-ratio:4/3;background:var(--chalk-deep);background-size:cover;background-position:center;position:relative;display:flex;align-items:center;justify-content:center}
-.testimonial-photo .photo-badge{font-family:'Space Grotesk';font-size:11px;font-weight:600;color:var(--ink-soft);text-align:center;letter-spacing:0.08em;text-transform:uppercase;background:rgba(255,255,255,0.92);padding:8px 12px;border:1px dashed var(--ink-soft)}
-.testimonial blockquote{margin:0;padding:22px 22px 14px;flex:1}
-.testimonial blockquote p{margin:0;font-size:15px;color:var(--ink-deep);line-height:1.5}
-.testimonial-footer{padding:0 22px 22px;font-family:'Space Grotesk';font-size:13px;color:var(--ink-soft);display:flex;flex-direction:column;gap:4px}
+.testimonial{background:#fff;border:1px solid var(--chalk-deep);display:flex;flex-direction:column;padding:24px}
+.testimonial-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.testimonial-stars{color:var(--gold);font-size:16px;letter-spacing:3px;font-weight:700}
+.testimonial-source{display:inline-flex;align-items:center;gap:6px;font-family:'Space Grotesk';font-size:11px;font-weight:600;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.08em}
+.testimonial-source .g-mark{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;background:#fff;border:1px solid var(--chalk-deep);border-radius:50%;color:var(--ink-deep);font-size:10px;font-weight:700;font-family:'Space Grotesk'}
+.testimonial blockquote{margin:0;padding:0;flex:1}
+.testimonial blockquote p{margin:0;font-size:15px;color:var(--ink-deep);line-height:1.55}
+.testimonial-footer{margin-top:20px;padding-top:16px;border-top:1px solid var(--chalk-deep);font-family:'Space Grotesk';font-size:13px;color:var(--ink-soft);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .testimonial-footer strong{font-weight:600;color:var(--ink-deep);font-size:14px}
-.testimonial-footer .chantier-tag{font-size:12px;font-weight:500;color:var(--gold-dark);letter-spacing:0.02em;text-transform:uppercase}
+.testimonial-footer .date{font-size:12px;color:var(--ink-soft);font-weight:500}
+.testimonials-cta{margin-top:28px;text-align:center}
+.testimonials-cta a{display:inline-block;font-family:'Space Grotesk';font-size:13px;font-weight:600;color:var(--ink-deep);text-transform:uppercase;letter-spacing:0.08em;text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:4px}
+.testimonials-cta a:hover{color:var(--gold-dark);border-bottom-color:var(--gold-dark)}
 
 @media (max-width:640px){
   .intro h1{font-size:30px;line-height:1.05}
@@ -170,62 +175,46 @@ footer a{color:var(--ink-soft);text-decoration:underline}
       </div>
     </div>
 
-    <!-- ====================================================================
-         BLOC TÉMOIGNAGES — EN ATTENTE DE MATIÈRE ARNAUD
-         ====================================================================
-         STATUT : désactivé (encapsulé dans un commentaire HTML).
-         Le CSS .testimonials / .testimonial-grid / .testimonial est en place
-         dans la feuille de style ci-dessus. Il suffit d'activer le bloc une
-         fois les témoignages réels d'Arnaud récupérés.
-
-         POUR ACTIVER :
-         1. Récupérer 2 témoignages auprès d'Arnaud :
-            - Prénom + commune du client
-            - 1 à 2 phrases de ce qu'il a dit (SMS, bouche-à-oreille, message)
-            - Nature du chantier
-            - 1 photo chantier par témoignage (format paysage 4:3 recommandé,
-              800×600 minimum, à déposer dans /images/)
-         2. Remplacer chaque [PLACEHOLDER] par le contenu réel
-         3. Supprimer les deux balises de commentaire HTML autour de
-            <section class="testimonials">...</section>
-         4. Commit + push
-    ==================================================================== -->
-    <!--
     <section class="testimonials">
-      <div class="h-eyebrow">Ce qu'en disent ceux qui ont déjà fait appel à Arnaud</div>
-      <h2 class="h-section">Des chantiers qui durent.</h2>
+      <div class="h-eyebrow">Ce qu'en disent les clients d'Arnaud</div>
+      <h2 class="h-section">Avis Google 5 étoiles sur 5.</h2>
 
       <div class="testimonial-grid">
 
         <article class="testimonial">
-          <div class="testimonial-photo" style="background-image:url('/images/temoignage-1.jpg')">
-            <span class="photo-badge">Photo chantier 1</span>
+          <div class="testimonial-header">
+            <span class="testimonial-stars" aria-label="5 étoiles sur 5">★★★★★</span>
+            <span class="testimonial-source"><span class="g-mark">G</span> Avis Google</span>
           </div>
           <blockquote>
-            <p>« [CITATION CLIENT 1 — 1 à 2 phrases concrètes, extraites d'un SMS ou d'un retour réel. Exemple de ton visé : « Arnaud est venu sous 3 jours, décaissage propre en une semaine, il a prévenu dès qu'il a vu un souci de pente. Zéro reprise à faire. »] »</p>
+            <p>« Très bonne expérience avec l'entreprise APTA. Très réactive sur les devis et les demandes concernant les chantiers. Chantier fini avec soins et minutie, je recommande vivement. »</p>
           </blockquote>
           <footer class="testimonial-footer">
-            <strong>[PRÉNOM 1]</strong> <span>— [COMMUNE 1]</span>
-            <span class="chantier-tag">[Nature chantier, ex : Plateforme maison neuve, 220 m²]</span>
+            <strong>Thomas L.</strong>
+            <span class="date">Octobre 2026</span>
           </footer>
         </article>
 
         <article class="testimonial">
-          <div class="testimonial-photo" style="background-image:url('/images/temoignage-2.jpg')">
-            <span class="photo-badge">Photo chantier 2</span>
+          <div class="testimonial-header">
+            <span class="testimonial-stars" aria-label="5 étoiles sur 5">★★★★★</span>
+            <span class="testimonial-source"><span class="g-mark">G</span> Avis Google</span>
           </div>
           <blockquote>
-            <p>« [CITATION CLIENT 2 — 1 à 2 phrases concrètes. Exemple de ton visé : « Devis clair, détaillé, 2 000 € de moins que le concurrent. Arrivé à l'heure, chantier bouclé dans le délai annoncé. »] »</p>
+            <p>« Arnaud a réalisé l'intégralité du terrassement de notre maison. Deux ans après, rien n'a bougé, que ce soit le chemin d'accès, le parking, la terrasse ou la fosse septique. Il maîtrise son métier à la perfection. Nous le recommandons les yeux fermés ! »</p>
           </blockquote>
           <footer class="testimonial-footer">
-            <strong>[PRÉNOM 2]</strong> <span>— [COMMUNE 2]</span>
-            <span class="chantier-tag">[Nature chantier, ex : Allée carrossable 180 m²]</span>
+            <strong>Lea P.</strong>
+            <span class="date">Avril 2024</span>
           </footer>
         </article>
 
       </div>
+
+      <div class="testimonials-cta">
+        <a href="https://www.google.com/search?q=APTA+Terrassement+Dordogne+avis" target="_blank" rel="noopener">Voir tous les avis Google →</a>
+      </div>
     </section>
-    -->
 
     <form class="devis" name="demande-devis" method="POST" action="https://formspree.io/f/xjyrypeo">
       <input type="hidden" name="_subject" value="Nouvelle demande de devis APTA (via /devis)">
