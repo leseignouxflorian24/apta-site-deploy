@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /merci.html
+Disallow: /devis-merci.html
+
+Sitemap: https://apta-terrassement.fr/sitemap.xml
